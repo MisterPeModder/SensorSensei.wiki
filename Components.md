@@ -18,7 +18,7 @@ LoRa Pins:
 
 ## Node Board
 
-name: HTIT-WB32LA_V3 (LoRa Node Dev Kit)  
+name: Lora 32 / HTIT-WB32LA_V3 (LoRa Node Dev Kit)  
 datasheet: https://resource.heltec.cn/download/WiFi_LoRa_32_V3/HTIT-WB32LA_V3(Rev1.1).pdf  
 GH: https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series  
 processor: ESP32-S3FN8  
