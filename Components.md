@@ -16,7 +16,7 @@ LoRa Pins:
 * LoRa DIO0: 26
 
 
-## Node Board
+## Gateway Board
 
 name: Lora 32 / HTIT-WB32LA_V3 (LoRa Node Dev Kit)  
 datasheet: https://resource.heltec.cn/download/WiFi_LoRa_32_V3/HTIT-WB32LA_V3(Rev1.1).pdf  
