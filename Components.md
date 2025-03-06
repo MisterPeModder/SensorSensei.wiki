@@ -3,7 +3,7 @@
 
 ## Sensor Board
 
-name: Lora 32 / T-Beam T22 V1.1 / T_BEAM_SX1276  
+name: T-Beam T22 V1.1 / T_BEAM_SX1276  
 store page: https://lilygo.cc/products/t-beam?variant=43059202719925  
 GH: https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series  
 
