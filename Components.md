@@ -16,6 +16,9 @@ LoRa Pins:
 * LoRa DIO0: 26
 
 
+![image](https://github.com/user-attachments/assets/e86551aa-cfa6-49cc-a031-568fee63eef3)
+
+
 ## Gateway Board
 
 name: Lora 32 / HTIT-WB32LA_V3 (LoRa Node Dev Kit)  
