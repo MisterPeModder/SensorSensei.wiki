@@ -49,6 +49,10 @@ name: GY-BMP280
 config key: `CFG_KEY_BMX280_READ`  
 method: `cfg::bmx280_read`  
 
+## DNMS (Intermediary board to connect to the microphone)
+
+firmware: https://github.com/hbitter/DNMS/blob/master/Firmware/Teensy/Teensy4.0/V4/DNMS_V4.4.4/DNMS_V4.4.4.ino  
+
 ## Other
 
 - long breadboard (power rails are full-length)  
