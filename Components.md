@@ -45,9 +45,9 @@ datasheet: https://octopart.com/datasheet/inmp441-invensense-86726512
 
 ## Pressure Sensor
 
-name: GY-BMP280
-config key: `CFG_KEY_BMX280_READ`
-method: `cfg::bmx280_read`
+name: GY-BMP280  
+config key: `CFG_KEY_BMX280_READ`  
+method: `cfg::bmx280_read`  
 
 ## Other
 
