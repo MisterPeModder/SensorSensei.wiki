@@ -1,0 +1,5 @@
+- Capteur de poussière pas compatible ?
+- Setup Microphone incomplet ? il ferait partie du DNMS (https://sensor.community/en/sensors/dnms)
+- Garder *toutes* les fonctions du firmware original ? A quel point ? Comment tester les autres capteurs ?
+- Comment gérer la consommation d'énergie ? le firmware original est gourmand en énergie.
+- Faut-il vraiment avoir sa propre visualisation ?
