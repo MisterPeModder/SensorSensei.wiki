@@ -41,6 +41,8 @@ wiki: https://www.waveshare.com/wiki/Dust_Sensor
 ## Microphone
 name: InvenSense INMP441  
 datasheet: https://octopart.com/datasheet/inmp441-invensense-86726512  
+tutorial: https://dronebotworkshop.com/esp32-i2s/
+
 
 
 ## Pressure Sensor
