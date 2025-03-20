@@ -9,3 +9,4 @@
 - Faut-il vraiment avoir sa propre visualisation ?  
   => pas sur, peut être vu après
 - ajouter un GUI sur l'écran de la gateway
+- prévoir d'avoir plusieurs clients de le protocole
