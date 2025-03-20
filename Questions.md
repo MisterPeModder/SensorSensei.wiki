@@ -19,9 +19,17 @@
 - refaire le firmware
 - concevoir un protocole évolutif
 - transmission LoRa
+- pourquoi il y autant de puces ???
+- sommeil
+- pas de crypto
 
 ## Gateway
 
 - concevoir un protocole
 - GUI sur écran
 - reception LoRa
+
+## Capteurs
+- temperature en C
+- pression
+- 
