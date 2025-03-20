@@ -8,4 +8,4 @@
   => mettre le contrôleur / ram en veille, dans un 2e temps
 - Faut-il vraiment avoir sa propre visualisation ?  
   => pas sur, peut être vu après
-- ajouter une GUI sur l'écran de la gateway
+- ajouter un GUI sur l'écran de la gateway
