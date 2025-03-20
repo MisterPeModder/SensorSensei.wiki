@@ -32,4 +32,4 @@
 ## Capteurs
 - temperature en C
 - pression
-- 
+- batterie restante
