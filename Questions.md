@@ -16,7 +16,7 @@
 
 ## Sensor board
 
-- refaire le firmware
+- refaire le firmware en _Rust_
 - concevoir un protocole évolutif
 - transmission LoRa
 - pourquoi il y autant de puces ???
@@ -25,7 +25,7 @@
 
 ## Gateway
 
-- concevoir un protocole en _Rust_
+- concevoir un protocole
 - GUI sur écran
 - reception LoRa
 
