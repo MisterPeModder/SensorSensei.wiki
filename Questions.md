@@ -25,7 +25,7 @@
 
 ## Gateway
 
-- concevoir un protocole
+- concevoir un protocole en _Rust_
 - GUI sur écran
 - reception LoRa
 
