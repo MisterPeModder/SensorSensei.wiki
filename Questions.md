@@ -10,3 +10,18 @@
   => pas sur, peut être vu après
 - ajouter un GUI sur l'écran de la gateway
 - prévoir d'avoir plusieurs clients de le protocole
+
+
+# A Faire
+
+## Sensor board
+
+- refaire le firmware
+- concevoir un protocole évolutif
+- transmission LoRa
+
+## Gateway
+
+- concevoir un protocole
+- GUI sur écran
+- reception LoRa
