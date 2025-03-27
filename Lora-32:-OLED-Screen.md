@@ -8,6 +8,11 @@ https://github.com/rust-embedded-community/ssd1306/blob/master/examples/async_te
 
 ## Arduino C++ Code
 
+For use in Arduino IDE.
+Board: `Heltec WiFi LoRa 32(V3)`
+Examples library: `Heltec ESP32 Dev-Boards`
+Heltech reference: https://docs.heltec.org/en/node/esp32/wifi_lora_32/example.html
+
 ```c++
 /*********
   Rui Santos
