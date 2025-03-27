@@ -1,3 +1,11 @@
+## WIP Implementation
+
+See this branch: 
+
+## Rust example
+
+https://github.com/rust-embedded-community/ssd1306/blob/master/examples/async_terminal_i2c.rs
+
 ## Arduino C++ Code
 
 ```c++
