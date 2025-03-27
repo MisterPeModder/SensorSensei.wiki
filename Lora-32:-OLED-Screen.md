@@ -1,6 +1,6 @@
 ## WIP Implementation
 
-See this branch: 
+See this branch: https://github.com/MisterPeModder/T-IOT-902/tree/feat/20/setup-gateway-embassy-framework
 
 ## Rust example
 
