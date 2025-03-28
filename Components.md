@@ -64,7 +64,8 @@ firmware: https://github.com/hbitter/DNMS/blob/master/Firmware/Teensy/Teensy4.0/
 
 ## Rust Libraries
 
-Radio HAL:
+LoRa / Radio HAL:
+- (**check this one first**) https://github.com/lora-rs/lora-rs 
 - https://github.com/rust-iot/radio-hal
 - https://github.com/matheo-lucak/rust-radio-sx127x (fork by former MSc-2 student)
 
