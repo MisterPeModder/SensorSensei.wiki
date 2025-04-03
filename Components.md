@@ -72,4 +72,5 @@ LoRa / Radio HAL:
 Dust Sensor:
 We'll have to write our own driver for this one.  
 Prior Art: https://github.com/melodyasper/embedded-rust-gp2y1014au (it's out of date)
+https://github.com/bugadani/esp32s3-defmt-example
 
