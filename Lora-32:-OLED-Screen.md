@@ -1,7 +1,3 @@
-## WIP Implementation
-
-See this branch: https://github.com/MisterPeModder/T-IOT-902/tree/feat/20/setup-gateway-embassy-framework
-
 ## Rust example
 
 https://github.com/rust-embedded-community/ssd1306/blob/master/examples/async_terminal_i2c.rs
